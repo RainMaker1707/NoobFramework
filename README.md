@@ -1,21 +1,17 @@
 # NoobFramework
 
 NoobFramework is a framework intended to teach how to manage UI from code with simple logic and basics OOP.
-
-Each project must declare, at least, one window, one panel and one widget to have a functional layout.
-
+Each project must declare, at least, one app to have a functional layout.
 It uses unheritance through Widgets to make each Panel a simple local Widget render instead of a complexe bloated renderer.
 
 
-Minimal code to open an empty window:
+Minimal code to open an app:
 ```py
-from NoobFramework import Window
+from src import Application
 
-title = "My beautiful noob window"
-w = Window(title)
-w.open()
+app = Application(width=500, height=500)
+app.run()
 ```
-
 
 ## Window
 ## Panel
